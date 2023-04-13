@@ -1,4 +1,4 @@
-**# HOLA - BIENVENIDOS! HELLO - WELCOME! BONJOUR - BIENVENUE! こんにちは - いらっしゃいませ! CIAO - BENVENUTA! HALLO - WELKOM! OLÁ - BEM-VINDO! 你好 - 欢迎!**
+**HOLA - BIENVENIDOS! HELLO - WELCOME! BONJOUR - BIENVENUE! こんにちは - いらっしゃいませ! CIAO - BENVENUTA! HALLO - WELKOM! OLÁ - BEM-VINDO! 你好 - 欢迎!**
 
 
 This place is dedicated to exploring tourism in Ecuador. This project was born out of my love for travel and my passion for discovering new cultures and experiences.
