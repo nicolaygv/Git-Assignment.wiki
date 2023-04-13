@@ -14,4 +14,4 @@ Because of its location on the equator, Ecuador doesn't really have seasons, so 
 
 From the breathtaking beaches of the Pacific Coast to the snow-capped mountains of the Andean Highlands, and the lush jungle of the Amazon Rainforest, there's no shortage of incredible things to see and do in Ecuador. And that's not even mentioning the amazing cultural experiences, like visiting historic colonial cities, trying out delicious local cuisine, or meeting indigenous communities that have preserved their traditions for centuries.
 
-**Note: I used the websites and pictures to elaborate this two files**
+**Note: I used the websites and pictures uploaded in GitHub to elaborate these two files**
